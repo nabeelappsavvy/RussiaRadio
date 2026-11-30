@@ -47,11 +47,9 @@ object AppConfig {
     const val PRODUCT_MONTHLY = "premium_monthly"
     const val PRODUCT_ANNUAL = "premium_annual"
 
-    /** Fallback prices (the approved plans, same as Sleep Fan). All
-     *  paywall TEXT around these prices resolves through PaywallStrings
-     *  (device-language rule) — no language lives in this file. */
-    const val FALLBACK_MONTHLY_PRICE = "$2.99"
-    const val FALLBACK_ANNUAL_PRICE = "$19.99"
+    // No local fallback prices exist — by policy. Paywall prices come
+    // only from the store product (localized); while unavailable the
+    // paywall renders no amount (Subscriptions policy, 2026-12-01).
 
     // ---- AdMob mediation (adapters built in 2026-11-26; signups later) ----
     /**

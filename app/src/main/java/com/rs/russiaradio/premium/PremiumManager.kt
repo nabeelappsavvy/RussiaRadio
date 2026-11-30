@@ -25,12 +25,17 @@ enum class Plan { MONTHLY, ANNUAL }
 /** Terminal state of a purchase attempt — kept distinct for funnel analytics. */
 enum class PurchaseResult { SUCCESS, CANCELLED, FAILURE, NOT_CONFIGURED }
 
-/** Everything the paywall renders for one plan — always fully populated, never null. */
+/** Everything the paywall renders for one plan.
+ *  [priceText] is ALWAYS the store product's own formatted, localized
+ *  price — or BLANK while the store product is unavailable. No price is
+ *  ever invented locally: a hardcoded amount next to the Play cart's
+ *  localized price is a Subscriptions-policy violation (the Pakistan
+ *  Radio 21.1 rejection, 2026-12-01). */
 data class PlanOffer(
     val plan: Plan,
-    val priceText: String,          // "$2.99" / "$19.99"
+    val priceText: String,          // store-formatted price, "" while unavailable
     val periodText: String,         // "/month" / "/year"
-    val perMonthText: String?,      // "$1.67/month" for annual
+    val perMonthText: String?,      // per-month equivalent for annual, from the real price
     val badge: String?,             // "Best Value — save 44%" for annual
     val trialText: String?,         // "Try free for 3 days" when a real trial exists
     val pkg: Package?               // null until the store products exist
@@ -39,9 +44,13 @@ data class PlanOffer(
     val headlineLine: String
         get() {
             val s = PaywallStrings.current()
-            val priceWithPeriod = "$priceText$periodText"
-            return if (trialText != null) s.headlineTrial(trialText, priceWithPeriod)
-            else s.headlineSubscribe(priceWithPeriod)
+            return when {
+                trialText != null && priceText.isNotBlank() ->
+                    s.headlineTrial(trialText, "$priceText$periodText")
+                priceText.isNotBlank() -> s.headlineSubscribe("$priceText$periodText")
+                trialText != null -> trialText
+                else -> s.headlinePlain
+            }
         }
 
     val buttonText: String
@@ -57,8 +66,9 @@ data class PlanOffer(
  * run live. Safety net: if the key were
  * ever blank the SDK is NEVER configured (configuring with a blank key
  * crashes), purchases answer [PurchaseResult.NOT_CONFIGURED], restores
- * answer "not set up yet", and the paywall renders the config fallback
- * prices — the whole premium surface stays alive and testable (via the
+ * answer "not set up yet", and the paywall renders its price-free state
+ * (plan cards without amounts — never an invented price) and the whole
+ * premium surface stays alive and testable (via the
  * debug QA unlock) with zero dead ends.
  *
  * The entitlement drives [AdsGate.setPremium] — premium = every ad
@@ -121,7 +131,7 @@ class PremiumManager(context: Context) {
         Purchases.sharedInstance.getOfferingsWith(
             onError = {
                 // Billing unavailable / no network / products not created yet:
-                // the paywall renders the config fallback prices, never a spinner.
+                // the paywall renders its price-free state, never a spinner.
                 _offers.value = fallbackOffers()
             },
             onSuccess = { offerings ->
@@ -250,7 +260,10 @@ class PremiumManager(context: Context) {
         val trial = trialTextOf(pkg)
         return PlanOffer(
             plan = Plan.MONTHLY,
-            priceText = product?.price?.formatted ?: AppConfig.FALLBACK_MONTHLY_PRICE,
+            // The store's own formatted price or NOTHING — never a
+            // hardcoded amount (Subscriptions policy: the displayed
+            // currency must match the payment cart's, localized).
+            priceText = product?.price?.formatted ?: "",
             periodText = PaywallStrings.current().periodMonth,
             perMonthText = null,
             badge = null,
@@ -261,22 +274,23 @@ class PremiumManager(context: Context) {
 
     private fun annualOffer(pkg: Package?): PlanOffer {
         val product = pkg?.product
-        val priceText = product?.price?.formatted ?: AppConfig.FALLBACK_ANNUAL_PRICE
         val strings = PaywallStrings.current()
-        // Per-month equivalent from the real price when available; the
-        // fallback derives it from the fallback annual price ($19.99/12).
-        val perMonth = product?.price?.amountMicros?.let { micros ->
-            val per = micros / 12.0 / 1_000_000.0
-            val symbol = priceText.firstOrNull { !it.isDigit() && it != '.' && it != ',' }?.toString() ?: "$"
+        // Per-month equivalent derived ONLY from the real store price,
+        // in the product's OWN currency — the symbol is resolved from
+        // the product's currency code (never scraped from the formatted
+        // string, never a hardcoded fallback). Null while the store
+        // price is unavailable: the card then shows no amount at all.
+        val perMonth = product?.price?.let { price ->
+            val per = price.amountMicros / 12.0 / 1_000_000.0
+            val symbol = runCatching {
+                java.util.Currency.getInstance(price.currencyCode)
+                    .getSymbol(java.util.Locale.getDefault())
+            }.getOrNull() ?: ""
             strings.perMonth(symbol, per)
-        } ?: run {
-            val annual = AppConfig.FALLBACK_ANNUAL_PRICE.filter { it.isDigit() || it == '.' }.toDoubleOrNull() ?: 0.0
-            val symbol = priceText.firstOrNull { !it.isDigit() && it != '.' && it != ',' }?.toString() ?: "$"
-            strings.perMonth(symbol, annual / 12.0)
         }
         return PlanOffer(
             plan = Plan.ANNUAL,
-            priceText = priceText,
+            priceText = product?.price?.formatted ?: "",
             periodText = strings.periodYear,
             perMonthText = perMonth,
             badge = strings.annualBadge,
@@ -307,7 +321,7 @@ class PremiumManager(context: Context) {
         return PaywallStrings.current().trial(value, unit)
     }
 
-    /** Config fallback offers (annual first, pre-selected in the UI). */
+    /** Price-free fallback offers (annual first, pre-selected in the UI). */
     fun fallbackOffers(): List<PlanOffer> = listOf(
         annualOffer(null),
         monthlyOffer(null)

@@ -3,6 +3,21 @@
 Detailed change history for every build/version of this app.
 Repo: nabeelappsavvy/RussiaRadio · package com.rs.russiaradio.
 
+## v1.0.0 (versionCode 2) — 2026-12-01 — Subscriptions-policy paywall price fix, READY-HELD
+
+- **Paywall prices FIXED** (Google Play Subscriptions policy — "Currency differences
+  with prominent display price", the Pakistan Radio 21.1 rejection; fleet audit
+  `PAYWALL-PRICE-AUDIT-2026-12-01.md`): every hardcoded/local fallback price is
+  removed from the purchase flow. `AppConfig.FALLBACK_*_PRICE` constants deleted;
+  PremiumManager monthly/annual `priceText` is now the store product's own
+  formatted localized price (`product.price.formatted`) or blank; the annual
+  per-month figure is derived only from the real price, its symbol resolved from
+  the product's currency code (never a "$" default), null while the price is
+  unavailable; `fallbackOffers()` are price-free and the paywall renders no
+  amount while the store price is unavailable.
+- versionCode 1 → 2. Not submitted (submission hold) — ready-held.
+  Diaspora-only note stands: Russia stays EXCLUDED as a distribution country.
+
 ## v1.0.0 (versionCode 1) — 2026-11-30 — FIRST BUILD, ready-held (no submission)
 
 Built by the GQ 1 build lane from the fleet com.rs.* native Kotlin/Compose

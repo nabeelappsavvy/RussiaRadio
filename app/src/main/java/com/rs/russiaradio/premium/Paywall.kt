@@ -355,15 +355,19 @@ private fun PlanRow(offer: PlanOffer, selected: Boolean, onClick: () -> Unit) {
     val s = PaywallStrings.current()
     // Annual is framed by its per-month equivalent (the anchor pattern);
     // Monthly's own price IS its per-month price.
-    val bigPrice = if (offer.plan == Plan.ANNUAL && offer.perMonthText != null) {
-        offer.perMonthText.substringBefore("/") to s.periodMonth
-    } else {
-        offer.priceText to offer.periodText
+    // While the store price is unavailable (blank priceText) the card
+    // shows a neutral dash — never an invented amount.
+    val hasPrice = offer.priceText.isNotBlank()
+    val bigPrice = when {
+        offer.plan == Plan.ANNUAL && offer.perMonthText != null ->
+            offer.perMonthText.substringBefore("/") to s.periodMonth
+        hasPrice -> offer.priceText to offer.periodText
+        else -> "—" to ""
     }
-    val billedNote = if (offer.plan == Plan.ANNUAL) {
-        s.billedAnnual(offer.priceText)
-    } else {
-        s.billedMonthly
+    val billedNote = when {
+        offer.plan == Plan.ANNUAL && hasPrice -> s.billedAnnual(offer.priceText)
+        offer.plan == Plan.ANNUAL -> s.billedAnnualPlain
+        else -> s.billedMonthly
     }
     Row(
         modifier = Modifier
@@ -448,6 +452,8 @@ private fun PlanRow(offer: PlanOffer, selected: Boolean, onClick: () -> Unit) {
  */
 private fun disclosureLine(offer: PlanOffer): String {
     val s = PaywallStrings.current()
+    // No store price yet: renewal terms only, no amount is shown.
+    if (offer.priceText.isBlank()) return s.renewalNoPrice
     val price = "${offer.priceText}${offer.periodText}"
     return if (offer.trialText != null) {
         s.disclosureTrial(offer.trialText, price)
