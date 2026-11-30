@@ -1,0 +1,100 @@
+name: Build (CI)
+
+# Build farm — signed release AAB on GitHub-hosted runners.
+# The per-app upload keystore is injected from repo secrets into
+# $KEYSTORE_DIR (KEYSTORE_B64 / KEYSTORE_PASSWORD / KEY_PASSWORD /
+# KEY_ALIAS); app/build.gradle.kts picks it up from there. Nothing
+# secret is ever committed. The AAB is published to the `builds`
+# branch because artifact downloads are blocked for the fleet API
+# helper — the branch is fetchable over plain git.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: Signed release AAB
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Gradle 8.13 (with dependency cache)
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.13'
+
+      - name: Install Android SDK platform 36 + build-tools 36.0.0
+        run: |
+          SDKMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$SDKMANAGER" --licenses > /dev/null 2>&1 || true
+          "$SDKMANAGER" "platforms;android-36" "build-tools;36.0.0"
+
+      - name: Inject signing material
+        env:
+          KEYSTORE_B64: ${{ secrets.KEYSTORE_B64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/ks"
+          echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/ks/ukraine-upload.jks"
+          cat > "$RUNNER_TEMP/ks/signing.properties" <<EOF
+          storeFile=ukraine-upload.jks
+          storePassword=$KEYSTORE_PASSWORD
+          keyAlias=$KEY_ALIAS
+          keyPassword=$KEY_PASSWORD
+          EOF
+          echo "KEYSTORE_DIR=$RUNNER_TEMP/ks" >> "$GITHUB_ENV"
+
+      - name: Build signed release AAB + APK, run unit tests
+        run: gradle assembleRelease bundleRelease testDebugUnitTest --stacktrace
+
+      - name: Report bundle
+        run: |
+          AAB=app/build/outputs/bundle/release/app-release.aab
+          ls -la "$AAB"
+          md5sum "$AAB"
+          keytool -printcert -jarfile "$AAB" | grep -E "SHA256|Owner" || true
+
+      - name: Upload AAB artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ukraine-radio-release
+          path: app/build/outputs/bundle/release/*.aab
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Publish AAB to builds branch
+        run: |
+          mkdir -p /tmp/aab-out
+          cp app/build/outputs/bundle/release/app-release.aab /tmp/aab-out/ukraine-radio-1.0.0.aab
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          if git ls-remote --exit-code origin builds > /dev/null 2>&1; then
+            git fetch origin builds
+            git checkout -B builds origin/builds
+          else
+            git checkout --orphan builds
+            git rm -rf . > /dev/null 2>&1 || true
+          fi
+          mkdir -p release
+          cp /tmp/aab-out/ukraine-radio-1.0.0.aab release/
+          git add release/ukraine-radio-1.0.0.aab
+          git commit -m "Ukraine Radio 1.0.0 AAB (main ${GITHUB_SHA::7})" || echo "no change"
+          git push origin builds

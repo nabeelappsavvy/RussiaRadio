@@ -1,0 +1,19 @@
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+app/google-services.json
+*.iml
+.idea/
+
+# Upload key backup — secrets, never committed (fleet pattern: keystores live outside git)
+release/upload-key-backup/
+
+# per-app upload key backup (Mac ~/apps/keystore-greece is the live copy)
+signing/
+
+# phase 2 local-only
+RC-KEY.md
+release/
+qa/shots/

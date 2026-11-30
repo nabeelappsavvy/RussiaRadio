@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android Auto (v1.1): this app is a media app for the car.
+     The browse/playback surface is the MediaLibraryService in
+     RadioService (androidx media template) — no separate car UI. -->
+<automotiveApp>
+    <uses name="media" />
+</automotiveApp>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Радио Россия FM Live</string>
+    <string name="notification_channel_playback">Сейчас играет</string>
+    <string name="notification_channel_updates">Обновления</string>
+    <string name="notification_channel_reminders">Напоминания</string>
+</resources>

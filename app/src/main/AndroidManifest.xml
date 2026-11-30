@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <!-- NOTE: do NOT declare android.hardware.type.automotive here.
+         Play Console rejects any AAB that declares that uses-feature
+         together with the com.google.android.gms.car.application
+         meta-data (phone-based Android Auto). The meta-data alone is
+         the correct declaration. -->
+
+    <application
+        android:name=".RussiaRadioApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.RussiaRadio"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="36">
+
+        <!-- usesCleartextTraffic: several long-running public radio streams
+             are still served over plain http:// (verified in stations.json).
+             The station LIST itself is always fetched over https. -->
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Android Auto declaration (v1.1). -->
+        <meta-data
+            android:name="com.google.android.gms.car.application"
+            android:resource="@xml/automotive_app_desc" />
+
+        <!-- Media3 media-library playback service: foreground, survives
+             screen-off and task swipe-away while playing. Serves both the
+             phone MediaSession controllers and the Android Auto browse
+             tree (MediaLibraryService, v1.1). -->
+        <service
+            android:name=".player.RadioService"
+            android:exported="true"
+            android:foregroundServiceType="mediaPlayback">
+            <intent-filter>
+                <action android:name="androidx.media3.session.MediaSessionService" />
+                <action android:name="androidx.media3.session.MediaLibraryService" />
+                <action android:name="android.media.session.MediaButtonReceiver" />
+            </intent-filter>
+        </service>
+
+        <!-- AdMob app ID: real Russia Radio app ID. Kept in sync with AppConfig.ADMOB_APP_ID. -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-8563560653288486~7367285203" />
+
+        <!-- Firebase Cloud Messaging. Only receives anything when
+             google-services.json is in the build (Firebase guarded at
+             init — see RussiaRadioApp). Notification payloads shown by
+             the SDK in the background use this icon + channel. -->
+        <service
+            android:name=".notify.RadioMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_icon"
+            android:resource="@drawable/ic_notification" />
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_channel_id"
+            android:value="greece_updates" />
+
+        <!-- 3-stage retention series (day 2/5/10 at 19:00 local —
+             see RetentionSeries). The boot receiver re-arms its
+             alarms after a reboot. -->
+        <receiver
+            android:name=".notify.RetentionSeriesReceiver"
+            android:exported="false" />
+        <receiver
+            android:name=".notify.RetentionBootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

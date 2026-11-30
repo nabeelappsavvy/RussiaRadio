@@ -1,0 +1,1315 @@
+[
+ {
+  "name": "Коммерсантъ FM",
+  "streamUrl": "https://kommersant77.hostingradio.ru:8085/kommersant128.mp3",
+  "website": "https://www.kommersant.ru/fm",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Новости и разговоры",
+  "order": 1,
+  "active": true,
+  "mirrors": [
+   "http://kommersant77.hostingradio.ru:8016/kommersant64.mp3"
+  ],
+  "urlBitrates": {
+   "https://kommersant77.hostingradio.ru:8085/kommersant128.mp3": 128,
+   "http://kommersant77.hostingradio.ru:8016/kommersant64.mp3": 64
+  },
+  "mirrorBitrates": {
+   "http://kommersant77.hostingradio.ru:8016/kommersant64.mp3": 64
+  }
+ },
+ {
+  "name": "Бизнес FM",
+  "streamUrl": "https://bfm.hostingradio.ru:9075/fm",
+  "website": "https://www.bfm.ru",
+  "logo": "",
+  "bitrate": 256,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Новости и разговоры",
+  "order": 2,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://bfm.hostingradio.ru:9075/fm": 256
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Эхо",
+  "streamUrl": "https://noasrv.caster.fm:10034/stream",
+  "website": "https://echo.fm",
+  "logo": "",
+  "bitrate": 96,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Новости и разговоры",
+  "order": 3,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://noasrv.caster.fm:10034/stream": 96
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Серебряный Дождь",
+  "streamUrl": "http://silverrain.hostingradio.ru/silver128.mp3",
+  "website": "https://www.silver.ru",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Новости и разговоры",
+  "order": 4,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://silverrain.hostingradio.ru/silver128.mp3": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Радио Книга",
+  "streamUrl": "http://bookradio.hostingradio.ru:8069/fm",
+  "website": "https://radiokniga.ru",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Новости и разговоры",
+  "order": 5,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://bookradio.hostingradio.ru:8069/fm": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Искатель",
+  "streamUrl": "http://iskatel.hostingradio.ru:8015/iskatel-128.mp3",
+  "website": "https://radioiskatel.ru",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Новости и разговоры",
+  "order": 6,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://iskatel.hostingradio.ru:8015/iskatel-128.mp3": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Европа Плюс",
+  "streamUrl": "http://ep128server.streamr.ru:8030/ep128",
+  "website": "https://europaplus.ru",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Поп и хиты",
+  "order": 7,
+  "active": true,
+  "mirrors": [
+   "http://hls-02-europaplus.emgsound.ru/11/playlist.m3u8",
+   "https://europaplus.hostingradio.ru:8014/europaplus320.mp3"
+  ],
+  "urlBitrates": {
+   "http://ep128server.streamr.ru:8030/ep128": 128,
+   "http://hls-02-europaplus.emgsound.ru/11/playlist.m3u8": 128,
+   "https://europaplus.hostingradio.ru:8014/europaplus320.mp3": 320
+  },
+  "mirrorBitrates": {
+   "http://hls-02-europaplus.emgsound.ru/11/playlist.m3u8": 128,
+   "https://europaplus.hostingradio.ru:8014/europaplus320.mp3": 320
+  }
+ },
+ {
+  "name": "Русское Радио",
+  "streamUrl": "https://rusradio.hostingradio.ru/rusradio128.mp3",
+  "website": "https://rusradio.ru",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Поп и хиты",
+  "order": 8,
+  "active": true,
+  "mirrors": [
+   "https://rusradio.hostingradio.ru/rusradio96.aacp"
+  ],
+  "urlBitrates": {
+   "https://rusradio.hostingradio.ru/rusradio128.mp3": 128,
+   "https://rusradio.hostingradio.ru/rusradio96.aacp": 96
+  },
+  "mirrorBitrates": {
+   "https://rusradio.hostingradio.ru/rusradio96.aacp": 96
+  }
+ },
+ {
+  "name": "Авторадио",
+  "streamUrl": "https://online2.gkvr.ru:8001/avtoradio_mzd_64.aac",
+  "website": "https://www.avtoradio.ru",
+  "logo": "",
+  "bitrate": 64,
+  "codec": "AAC",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Поп и хиты",
+  "order": 9,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://online2.gkvr.ru:8001/avtoradio_mzd_64.aac": 64
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Дорожное Радио",
+  "streamUrl": "http://dorognoe.hostingradio.ru:8000/dorognoe",
+  "website": "https://www.dorognoe.ru",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Поп и хиты",
+  "order": 10,
+  "active": true,
+  "mirrors": [
+   "https://dorognoe.hostingradio.ru/dorognoe_acc"
+  ],
+  "urlBitrates": {
+   "http://dorognoe.hostingradio.ru:8000/dorognoe": 128,
+   "https://dorognoe.hostingradio.ru/dorognoe_acc": 128
+  },
+  "mirrorBitrates": {
+   "https://dorognoe.hostingradio.ru/dorognoe_acc": 128
+  }
+ },
+ {
+  "name": "Радио Ваня",
+  "streamUrl": "https://icecast-radiovanya.cdnvideo.ru/radiovanya",
+  "website": "https://radiovanya.ru",
+  "logo": "",
+  "bitrate": 64,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Поп и хиты",
+  "order": 11,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://icecast-radiovanya.cdnvideo.ru/radiovanya": 64
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Ретро FM",
+  "streamUrl": "http://retroserver.streamr.ru:8043/retro128",
+  "website": "https://retrofm.ru",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Поп и хиты",
+  "order": 12,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://retroserver.streamr.ru:8043/retro128": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Радио 7 на семи холмах",
+  "streamUrl": "http://radio7server.streamr.ru:8040/radio7256.mp3",
+  "website": "https://radio7.ru",
+  "logo": "",
+  "bitrate": 256,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Поп и хиты",
+  "order": 13,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://radio7server.streamr.ru:8040/radio7256.mp3": 256
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Юмор FM",
+  "streamUrl": "https://gpm.hostingradio.ru/gpm-humorfm495.aacp",
+  "website": "https://www.veseloeradio.ru",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "AAC",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Поп и хиты",
+  "order": 14,
+  "active": true,
+  "mirrors": [
+   "https://fed.fmplay.ru:8000/humor-32.aac"
+  ],
+  "urlBitrates": {
+   "https://gpm.hostingradio.ru/gpm-humorfm495.aacp": 128,
+   "https://fed.fmplay.ru:8000/humor-32.aac": 32
+  },
+  "mirrorBitrates": {
+   "https://fed.fmplay.ru:8000/humor-32.aac": 32
+  }
+ },
+ {
+  "name": "Радио Дача",
+  "streamUrl": "https://listen.vdfm.ru:8000/dacha",
+  "website": "https://www.radiodacha.ru",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Поп и хиты",
+  "order": 15,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://listen.vdfm.ru:8000/dacha": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Новое Радио",
+  "streamUrl": "http://stream.newradio.ru/moscow.novoe.aacp",
+  "website": "https://newradio.ru",
+  "logo": "",
+  "bitrate": 96,
+  "codec": "AAC",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Поп и хиты",
+  "order": 16,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://stream.newradio.ru/moscow.novoe.aacp": 96
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Хит FM",
+  "streamUrl": "https://hitfm.hostingradio.ru/hitfm128.mp3",
+  "website": "https://hitfm.ru",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Поп и хиты",
+  "order": 17,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://hitfm.hostingradio.ru/hitfm128.mp3": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Милицейская Волна",
+  "streamUrl": "https://radiomv.hostingradio.ru:80/radiomv128.mp3",
+  "website": "https://www.radiomv.ru",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Поп и хиты",
+  "order": 18,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://radiomv.hostingradio.ru:80/radiomv128.mp3": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Восток FM",
+  "streamUrl": "https://air2.volna.top/VostokFM-MSK",
+  "website": "http://vostok.fm/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Поп и хиты",
+  "order": 19,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://air2.volna.top/VostokFM-MSK": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Радио Шоколад",
+  "streamUrl": "http://choco.hostingradio.ru:10010/fm",
+  "website": "http://www.chocoradio.ru/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Поп и хиты",
+  "order": 20,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://choco.hostingradio.ru:10010/fm": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Эльдорадио",
+  "streamUrl": "http://emgspb.hostingradio.ru/eldoradio128.mp3",
+  "website": "https://spb.retrofm.ru/online/player.php",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Поп и хиты",
+  "order": 21,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://emgspb.hostingradio.ru/eldoradio128.mp3": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Comedy Radio",
+  "streamUrl": "http://23.105.238.4/gpm-comedyradio495.aacp",
+  "website": "https://comedyradio.ru",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "AAC",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Поп и хиты",
+  "order": 22,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://23.105.238.4/gpm-comedyradio495.aacp": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Детское Радио",
+  "streamUrl": "https://gpm.hostingradio.ru/gpm-detifm495.aacp",
+  "website": "https://www.deti.fm",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "AAC",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Поп и хиты",
+  "order": 23,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://gpm.hostingradio.ru/gpm-detifm495.aacp": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Радио Родных Дорог",
+  "streamUrl": "https://stream1.radiord.ru:8000/live128.mp3",
+  "website": "https://top-radio.ru/web/rodnyix-dorog",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Поп и хиты",
+  "order": 24,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream1.radiord.ru:8000/live128.mp3": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Радио Шансон",
+  "streamUrl": "http://chanson.hostingradio.ru:8041/chanson256.mp3",
+  "website": "https://radioshanson.ru",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Русские хиты",
+  "order": 25,
+  "active": true,
+  "mirrors": [
+   "http://chanson.hostingradio.ru:8041/chanson128.mp3"
+  ],
+  "urlBitrates": {
+   "http://chanson.hostingradio.ru:8041/chanson256.mp3": 128,
+   "http://chanson.hostingradio.ru:8041/chanson128.mp3": 128
+  },
+  "mirrorBitrates": {
+   "http://chanson.hostingradio.ru:8041/chanson128.mp3": 128
+  }
+ },
+ {
+  "name": "Радио Русские Песни",
+  "streamUrl": "http://listen.rusongs.ru/ru-mp3-128",
+  "website": "http://rusongs.ru/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Русские хиты",
+  "order": 26,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://listen.rusongs.ru/ru-mp3-128": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Калина Красная",
+  "streamUrl": "http://icecast-studio21.cdnvideo.ru/KalynaK_1a",
+  "website": "http://kalina.fm/",
+  "logo": "",
+  "bitrate": 160,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Русские хиты",
+  "order": 27,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://icecast-studio21.cdnvideo.ru/KalynaK_1a": 160
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Высоцкий",
+  "streamUrl": "https://rr-vysockij.hostingradio.ru/vysockij96.aacp",
+  "website": "https://rusradio.ru/",
+  "logo": "",
+  "bitrate": 96,
+  "codec": "AAC",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Русские хиты",
+  "order": 28,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://rr-vysockij.hostingradio.ru/vysockij96.aacp": 96
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Золотой Граммофон",
+  "streamUrl": "https://rr-zolotoigrammofon.hostingradio.ru/zolotoigrammofon96.aacp",
+  "website": "https://rusradio.ru/",
+  "logo": "",
+  "bitrate": 96,
+  "codec": "AAC",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Русские хиты",
+  "order": 29,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://rr-zolotoigrammofon.hostingradio.ru/zolotoigrammofon96.aacp": 96
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Радио Советская Классика",
+  "streamUrl": "https://rr-sovclass.hostingradio.ru/sovclass96.aacp",
+  "website": "https://all-radio.online/",
+  "logo": "",
+  "bitrate": 96,
+  "codec": "AAC",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Русские хиты",
+  "order": 30,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://rr-sovclass.hostingradio.ru/sovclass96.aacp": 96
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Русский Хит",
+  "streamUrl": "https://air2.volna.top/RusHit-MSK",
+  "website": "https://fm-24.ru/web/russkij-xit",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Русские хиты",
+  "order": 31,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://air2.volna.top/RusHit-MSK": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Радио Ностальжи",
+  "streamUrl": "https://listen7.myradio24.com/alexx333",
+  "website": "https://myradio24.com/alexx333",
+  "logo": "",
+  "bitrate": 320,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Русские хиты",
+  "order": 32,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://listen7.myradio24.com/alexx333": 320
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Русская Волна",
+  "streamUrl": "https://ru2.volna.top/RuWave48",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Русские хиты",
+  "order": 33,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://ru2.volna.top/RuWave48": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Наше Радио",
+  "streamUrl": "https://nashe1.hostingradio.ru/nashe-128.mp3",
+  "website": "https://www.nashe.ru",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Рок",
+  "order": 34,
+  "active": true,
+  "mirrors": [
+   "http://nashe.streamr.ru/nashe-128.mp3"
+  ],
+  "urlBitrates": {
+   "https://nashe1.hostingradio.ru/nashe-128.mp3": 128,
+   "http://nashe.streamr.ru/nashe-128.mp3": 128
+  },
+  "mirrorBitrates": {
+   "http://nashe.streamr.ru/nashe-128.mp3": 128
+  }
+ },
+ {
+  "name": "Русский Рок",
+  "streamUrl": "http://rock.volna.top/RusRock",
+  "website": "https://m.the-radio.ru/radio/russian-rock-r2300",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Рок",
+  "order": 35,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://rock.volna.top/RusRock": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Радио Максимум",
+  "streamUrl": "http://maximum.hostingradio.ru/maximum128.mp3",
+  "website": "https://www.maximum.ru",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Рок",
+  "order": 36,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://maximum.hostingradio.ru/maximum128.mp3": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Русское Радио: Русский Рок",
+  "streamUrl": "https://rmg.hostingradio.ru/russkijrok96.aacp",
+  "website": "https://rusradio.ru/",
+  "logo": "",
+  "bitrate": 96,
+  "codec": "AAC",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Рок",
+  "order": 37,
+  "active": true,
+  "mirrors": [
+   "http://rmg.hostingradio.ru/russkijrok96.aacp"
+  ],
+  "urlBitrates": {
+   "https://rmg.hostingradio.ru/russkijrok96.aacp": 96,
+   "http://rmg.hostingradio.ru/russkijrok96.aacp": 96
+  },
+  "mirrorBitrates": {
+   "http://rmg.hostingradio.ru/russkijrok96.aacp": 96
+  }
+ },
+ {
+  "name": "Наше Радио: Классик Рок",
+  "streamUrl": "http://nashe1.hostingradio.ru/nasheclassic.mp3",
+  "website": "http://www.nashe.ru/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Рок",
+  "order": 38,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://nashe1.hostingradio.ru/nasheclassic.mp3": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Наше Радио: Панки, хой!",
+  "streamUrl": "http://nashe1.hostingradio.ru/nashepunks.mp3",
+  "website": "http://www.nashe.ru/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Рок",
+  "order": 39,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://nashe1.hostingradio.ru/nashepunks.mp3": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Radio Maximum: Rock Hits",
+  "streamUrl": "https://rockhits.hostingradio.ru/rockhits96.aacp",
+  "website": "https://www.maximum.ru/",
+  "logo": "",
+  "bitrate": 96,
+  "codec": "AAC",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Рок",
+  "order": 40,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://rockhits.hostingradio.ru/rockhits96.aacp": 96
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "ROCK FM 80-е",
+  "streamUrl": "http://jfm1.hostingradio.ru:14536/rock80.mp3",
+  "website": "https://radiojazzfm.ru/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Рок",
+  "order": 41,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://jfm1.hostingradio.ru:14536/rock80.mp3": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "DFM",
+  "streamUrl": "https://dfm.hostingradio.ru/dfm96.aacp",
+  "website": "https://dfm.ru",
+  "logo": "",
+  "bitrate": 96,
+  "codec": "AAC",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Танцевальная",
+  "order": 42,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://dfm.hostingradio.ru/dfm96.aacp": 96
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "DFM Дискач 90-х",
+  "streamUrl": "https://dfm-disc90.hostingradio.ru/disc9096.aacp",
+  "website": "https://dfm.ru/",
+  "logo": "",
+  "bitrate": 96,
+  "codec": "AAC",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Танцевальная",
+  "order": 43,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://dfm-disc90.hostingradio.ru/disc9096.aacp": 96
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "DFM Russian Dance",
+  "streamUrl": "https://dfm-dfmrusdance.hostingradio.ru/dfmrusdance96.aacp",
+  "website": "https://dfm.ru/",
+  "logo": "",
+  "bitrate": 96,
+  "codec": "AAC",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Танцевальная",
+  "order": 44,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://dfm-dfmrusdance.hostingradio.ru/dfmrusdance96.aacp": 96
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Радио Рекорд",
+  "streamUrl": "http://radiorecord.hostingradio.ru/rr_main96.aacp",
+  "website": "https://www.radiorecord.ru",
+  "logo": "",
+  "bitrate": 96,
+  "codec": "AAC",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Танцевальная",
+  "order": 45,
+  "active": true,
+  "mirrors": [
+   "http://radiorecord.hostingradio.ru/rr_spb"
+  ],
+  "urlBitrates": {
+   "http://radiorecord.hostingradio.ru/rr_main96.aacp": 96,
+   "http://radiorecord.hostingradio.ru/rr_spb": 320
+  },
+  "mirrorBitrates": {
+   "http://radiorecord.hostingradio.ru/rr_spb": 320
+  }
+ },
+ {
+  "name": "Радио Рекорд: Russian Mix",
+  "streamUrl": "http://radiorecord.hostingradio.ru/rus96.aacp",
+  "website": "http://radiorecord.ru/",
+  "logo": "",
+  "bitrate": 96,
+  "codec": "AAC",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Танцевальная",
+  "order": 46,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://radiorecord.hostingradio.ru/rus96.aacp": 96
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Радио Рекорд: Супердискотека 90-х",
+  "streamUrl": "http://radiorecord.hostingradio.ru/sd9096.aacp",
+  "website": "http://radiorecord.ru/",
+  "logo": "",
+  "bitrate": 96,
+  "codec": "AAC",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Танцевальная",
+  "order": 47,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://radiorecord.hostingradio.ru/sd9096.aacp": 96
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Радио Рекорд: Remix",
+  "streamUrl": "http://radiorecord.hostingradio.ru/rmx96.aacp",
+  "website": "http://radiorecord.ru/",
+  "logo": "",
+  "bitrate": 96,
+  "codec": "AAC",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Танцевальная",
+  "order": 48,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://radiorecord.hostingradio.ru/rmx96.aacp": 96
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Радио Energy (NRJ)",
+  "streamUrl": "https://gpm.hostingradio.ru/gpm-energyfm495.aacp",
+  "website": "https://www.energyfm.ru",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "AAC",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Танцевальная",
+  "order": 49,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://gpm.hostingradio.ru/gpm-energyfm495.aacp": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Маруся FM",
+  "streamUrl": "https://listen.vdfm.ru:8000/marusya",
+  "website": "https://m.the-radio.ru/radio/marusya-fm-r2543",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Танцевальная",
+  "order": 50,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://listen.vdfm.ru:8000/marusya": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Пи FM",
+  "streamUrl": "https://cdn.pifm.ru/mp3",
+  "website": "http://pifm.ru/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Танцевальная",
+  "order": 51,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://cdn.pifm.ru/mp3": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Studio 21",
+  "streamUrl": "http://icecast-studio21.cdnvideo.ru/S21cl_1r",
+  "website": "https://studio21.ru",
+  "logo": "",
+  "bitrate": 256,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Танцевальная",
+  "order": 52,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://icecast-studio21.cdnvideo.ru/S21cl_1r": 256
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Радио Монте-Карло",
+  "streamUrl": "https://mc-mcgold.hostingradio.ru/mcgold96.aacp",
+  "website": "https://montecarlo.ru",
+  "logo": "",
+  "bitrate": 96,
+  "codec": "AAC",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Релакс и джаз",
+  "order": 53,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://mc-mcgold.hostingradio.ru/mcgold96.aacp": 96
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Радио Джаз 89.1",
+  "streamUrl": "http://jazz.streamr.ru/jazz-128.mp3",
+  "website": "https://www.radiojazzfm.ru",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Релакс и джаз",
+  "order": 54,
+  "active": true,
+  "mirrors": [
+   "http://nashe1.hostingradio.ru/jazz-128.mp3"
+  ],
+  "urlBitrates": {
+   "http://jazz.streamr.ru/jazz-128.mp3": 128,
+   "http://nashe1.hostingradio.ru/jazz-128.mp3": 128
+  },
+  "mirrorBitrates": {
+   "http://nashe1.hostingradio.ru/jazz-128.mp3": 128
+  }
+ },
+ {
+  "name": "Relax FM",
+  "streamUrl": "https://gpm.hostingradio.ru/gpm-relaxfm495.aacp",
+  "website": "https://relax-fm.ru",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "AAC",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Релакс и джаз",
+  "order": 55,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://gpm.hostingradio.ru/gpm-relaxfm495.aacp": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Радио Кафе",
+  "streamUrl": "http://cafe.volna.top/Cafe",
+  "website": "https://radiocafe.volna.top/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Релакс и джаз",
+  "order": 56,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://cafe.volna.top/Cafe": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Старое Радио",
+  "streamUrl": "http://195.91.237.50:8000/ices128",
+  "website": "https://www.staroeradio.ru",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Релакс и джаз",
+  "order": 57,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://195.91.237.50:8000/ices128": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Старое Радио: Музыка",
+  "streamUrl": "http://195.91.237.50:8000/music128",
+  "website": "http://www.staroeradio.ru/program",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Релакс и джаз",
+  "order": 58,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://195.91.237.50:8000/music128": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Instrumental Jazz",
+  "streamUrl": "https://jfm1.hostingradio.ru:14536/ijstream.mp3",
+  "website": "https://radiojazzfm.ru/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Релакс и джаз",
+  "order": 59,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://jfm1.hostingradio.ru:14536/ijstream.mp3": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Питер FM",
+  "streamUrl": "http://icecast-piterfm.cdnvideo.ru/piterfm",
+  "website": "https://piterfm.ru",
+  "logo": "",
+  "bitrate": 160,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Региональные",
+  "order": 60,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://icecast-piterfm.cdnvideo.ru/piterfm": 160
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Радио Сибирь",
+  "streamUrl": "https://stream.radiosibir.ru:8093/HQ",
+  "website": "https://www.radiosibir.ru",
+  "logo": "",
+  "bitrate": 192,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Региональные",
+  "order": 61,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.radiosibir.ru:8093/HQ": 192
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Радио Пилот",
+  "streamUrl": "https://online.pilotfm.ru/pilot",
+  "website": "https://pilotfm.ru/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Региональные",
+  "order": 62,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://online.pilotfm.ru/pilot": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Радио Континенталь",
+  "streamUrl": "http://stream01.radiocon.ru:8000/live",
+  "website": "http://radiocon.ru/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Региональные",
+  "order": 63,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://stream01.radiocon.ru:8000/live": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Радио Сити Тюмень",
+  "streamUrl": "http://online.100i6fm.ru:8000/city_mp3",
+  "website": "http://www.100i6fm.ru/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Региональные",
+  "order": 64,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://online.100i6fm.ru:8000/city_mp3": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Балтик Плюс",
+  "streamUrl": "http://bp.koenig.ru:8000/Baltic_Plus_mp3_128.mp3",
+  "website": "http://balticplus.ru/",
+  "logo": "",
+  "bitrate": 256,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Региональные",
+  "order": 65,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://bp.koenig.ru:8000/Baltic_Plus_mp3_128.mp3": 256
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Радио Мегаполис Самара",
+  "streamUrl": "http://online2.radio-megapolis.ru:8000/megapolis",
+  "website": "https://top-radio.ru/samara/megapolis",
+  "logo": "",
+  "bitrate": 64,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Региональные",
+  "order": 66,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://online2.radio-megapolis.ru:8000/megapolis": 64
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Бизнес FM Санкт-Петербург",
+  "streamUrl": "http://bfmreg.hostingradio.ru/spb.bfm128.mp3",
+  "website": "https://top-radio.ru/sankt-peterburg/business-fm",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Региональные",
+  "order": 67,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://bfmreg.hostingradio.ru/spb.bfm128.mp3": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Радио Вера",
+  "streamUrl": "http://77.39.8.49:8000/vera_air_96",
+  "website": "https://radiovera.ru",
+  "logo": "",
+  "bitrate": 96,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Духовные",
+  "order": 68,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://77.39.8.49:8000/vera_air_96": 96
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Радонеж",
+  "streamUrl": "http://icecast.radonezh.cdnvideo.ru:8000/rad",
+  "website": "https://radonezh.ru",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Духовные",
+  "order": 69,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://icecast.radonezh.cdnvideo.ru:8000/rad": 128
+  },
+  "mirrorBitrates": {}
+ },
+ {
+  "name": "Радио Образ",
+  "streamUrl": "http://213.177.106.78:8006/",
+  "website": "https://top-radio.ru/nizhnij-novgorod/obraz",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "russian",
+  "country": "Russia",
+  "category": "Духовные",
+  "order": 70,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://213.177.106.78:8006/": 128
+  },
+  "mirrorBitrates": {}
+ }
+]

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Firebase Remote Config in-code defaults. These ship inside the app, so
+     behaviour is exactly as designed even if the Remote Config console
+     template is never created.
+     RETENTION DEFAULT = OFF for Russia (fleet rule, Morocco precedent):
+     the retention push series must never send copy Nabeel has not seen.
+     The Russian copy below is DRAFT — it ships inert because
+     retention_enabled=false; flipping it on is a server-side Remote
+     Config change after his approval, no app update needed.
+     Copy parameters are read at fire time, so a console edit reaches
+     devices that already armed their alarms. -->
+<defaultsMap>
+    <entry>
+        <key>retention_enabled</key>
+        <value>false</value>
+    </entry>
+    <entry>
+        <key>retention_day2_title</key>
+        <value>Скучаете по своему радио? 📻</value>
+    </entry>
+    <entry>
+        <key>retention_day2_body</key>
+        <value>Европа Плюс, Русское Радио, DFM и ещё 70+ станций — уже в эфире.</value>
+    </entry>
+    <entry>
+        <key>retention_day5_title</key>
+        <value>Ваша любимая станция ждёт 🎶</value>
+    </entry>
+    <entry>
+        <key>retention_day5_body</key>
+        <value>Ваши избранные станции сохранены — возвращайтесь слушать.</value>
+    </entry>
+    <entry>
+        <key>retention_day10_title</key>
+        <value>Ваше место всё ещё здесь 🌙</value>
+    </entry>
+    <entry>
+        <key>retention_day10_body</key>
+        <value>Все ваши станции на месте. Слушаем снова.</value>
+    </entry>
+</defaultsMap>
